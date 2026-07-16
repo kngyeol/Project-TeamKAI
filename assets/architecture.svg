@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="470" viewBox="0 0 1400 470" role="img" aria-labelledby="title desc">
+  <title id="title">TeamKAI system architecture</title>
+  <desc id="desc">Sensors feed perception and planning before commands reach vehicle control.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#e4664a"/></marker>
+    <style>.h{font:700 26px Arial,sans-serif;fill:#f5f7f8}.t{font:17px Arial,sans-serif;fill:#aeb8c1}.s{font:700 15px Arial,sans-serif;fill:#e4664a}.card{fill:#14212a;stroke:#30414d;stroke-width:2}.mine{fill:#17242c;stroke:#e4664a;stroke-width:3}</style>
+  </defs>
+  <rect width="1400" height="470" rx="20" fill="#0b141b"/>
+  <text x="48" y="54" class="s">SYSTEM FLOW</text>
+  <g transform="translate(45 92)">
+    <rect class="card" width="270" height="295" rx="16"/><text x="28" y="48" class="h">Sensors</text>
+    <text x="28" y="94" class="t">Ouster LiDAR</text><text x="28" y="128" class="t">USB Camera</text><text x="28" y="162" class="t">GPS / IMU</text><text x="28" y="196" class="t">Encoder</text>
+  </g>
+  <g transform="translate(370 92)">
+    <rect class="mine" width="270" height="295" rx="16"/><text x="28" y="48" class="h">Perception</text><text x="28" y="74" class="s">PRIMARY ROLE</text>
+    <text x="28" y="116" class="t">Cone detection</text><text x="28" y="150" class="t">Left / right arrays</text><text x="28" y="184" class="t">Traffic recognition</text><text x="28" y="218" class="t">Coordinate input</text>
+  </g>
+  <g transform="translate(695 92)">
+    <rect class="mine" width="270" height="295" rx="16"/><text x="28" y="48" class="h">Planning</text><text x="28" y="74" class="s">PARTICIPATED</text>
+    <text x="28" y="116" class="t">Cone sorting</text><text x="28" y="150" class="t">Path generation</text><text x="28" y="184" class="t">Steering target</text><text x="28" y="218" class="t">Speed planning</text>
+  </g>
+  <g transform="translate(1020 92)">
+    <rect class="card" width="330" height="295" rx="16"/><text x="28" y="48" class="h">Vehicle Control</text>
+    <text x="28" y="94" class="t">Steering via CAN</text><text x="28" y="128" class="t">Speed / brake via ESP32</text><text x="28" y="162" class="t">Feedback</text><text x="28" y="196" class="t">E-Stop</text>
+  </g>
+  <path d="M315 240 H360" stroke="#e4664a" stroke-width="3" marker-end="url(#arrow)"/><path d="M640 240 H685" stroke="#e4664a" stroke-width="3" marker-end="url(#arrow)"/><path d="M965 240 H1010" stroke="#e4664a" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>

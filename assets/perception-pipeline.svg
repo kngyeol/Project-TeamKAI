@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="330" viewBox="0 0 1400 330" role="img" aria-labelledby="title desc">
+  <title id="title">TeamKAI LiDAR perception pipeline</title>
+  <desc id="desc">Four processing stages reduce a point cloud to left and right cone arrays.</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#e4664a"/></marker><style>.n{font:700 15px Arial,sans-serif;fill:#e4664a}.h{font:700 23px Arial,sans-serif;fill:#f6f7f8}.t{font:16px Arial,sans-serif;fill:#aeb8c1}.c{fill:#14212a;stroke:#30414d;stroke-width:2}</style></defs>
+  <rect width="1400" height="330" rx="20" fill="#0b141b"/>
+  <text x="45" y="50" class="n">LIDAR PERCEPTION</text>
+  <g transform="translate(45 82)"><rect class="c" width="280" height="180" rx="16"/><text x="25" y="42" class="n">01</text><text x="25" y="78" class="h">ROI Filter</text><text x="25" y="116" class="t">전방 관심 영역 유지</text></g>
+  <g transform="translate(385 82)"><rect class="c" width="280" height="180" rx="16"/><text x="25" y="42" class="n">02</text><text x="25" y="78" class="h">RANSAC</text><text x="25" y="116" class="t">지면 평면 제거</text></g>
+  <g transform="translate(725 82)"><rect class="c" width="280" height="180" rx="16"/><text x="25" y="42" class="n">03</text><text x="25" y="78" class="h">Height Filter</text><text x="25" y="116" class="t">콘 높이 후보 유지</text></g>
+  <g transform="translate(1065 82)"><rect class="c" width="290" height="180" rx="16"/><text x="25" y="42" class="n">04</text><text x="25" y="78" class="h">Track Arrays</text><text x="25" y="116" class="t">인접 콘 연결 · 좌우 분리</text></g>
+  <path d="M325 172H375" stroke="#e4664a" stroke-width="3" marker-end="url(#a)"/><path d="M665 172H715" stroke="#e4664a" stroke-width="3" marker-end="url(#a)"/><path d="M1005 172H1055" stroke="#e4664a" stroke-width="3" marker-end="url(#a)"/>
+</svg>

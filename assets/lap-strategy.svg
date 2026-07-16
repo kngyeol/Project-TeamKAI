@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="300" viewBox="0 0 1400 300" role="img" aria-labelledby="title desc">
+  <title id="title">TeamKAI two-lap strategy</title><desc id="desc">The first lap builds a track map and the second lap follows it.</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#e4664a"/></marker><style>.h{font:700 25px Arial,sans-serif;fill:#f6f7f8}.t{font:17px Arial,sans-serif;fill:#aeb8c1}.s{font:700 15px Arial,sans-serif;fill:#e4664a}.c{fill:#14212a;stroke:#30414d;stroke-width:2}</style></defs>
+  <rect width="1400" height="300" rx="20" fill="#0b141b"/><text x="48" y="50" class="s">TWO-LAP STRATEGY</text>
+  <g transform="translate(80 82)"><rect class="c" width="370" height="150" rx="16"/><text x="28" y="48" class="s">LAP 1</text><text x="28" y="84" class="h">Track Mapping</text><text x="28" y="118" class="t">콘 배열로 트랙맵 구성</text></g>
+  <g transform="translate(545 82)"><rect class="c" width="310" height="150" rx="16"/><text x="28" y="48" class="s">MAP</text><text x="28" y="84" class="h">Reusable Path</text><text x="28" y="118" class="t">다음 랩의 경로 기준</text></g>
+  <g transform="translate(950 82)"><rect class="c" width="370" height="150" rx="16"/><text x="28" y="48" class="s">LAP 2</text><text x="28" y="84" class="h">Map-based Follow</text><text x="28" y="118" class="t">빠른 추종을 목표로 한 전략</text></g>
+  <path d="M450 157H535" stroke="#e4664a" stroke-width="3" marker-end="url(#a)"/><path d="M855 157H940" stroke="#e4664a" stroke-width="3" marker-end="url(#a)"/>
+  <text x="700" y="270" text-anchor="middle" class="t">Strategy description · not presented as a completed performance result</text>
+</svg>
